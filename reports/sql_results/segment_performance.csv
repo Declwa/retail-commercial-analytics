@@ -1,0 +1,10 @@
+segment,customers,net_revenue,revenue_per_customer
+Champions,1257,11286941.43,8979.27
+Loyal Customers,598,1681684.26,2812.18
+At Risk,475,1323297.64,2785.89
+Potential Loyalists,715,682147.86,954.05
+Regular Customers,699,591453.79,846.14
+Hibernating,948,436562.97,460.51
+Lost Customers,904,280753.27,310.57
+Recent One-time Customers,238,78708.06,330.71
+Non-positive net spend,18,-1549.46,-86.08
