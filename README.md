@@ -140,19 +140,19 @@ The Regency Cakestand 3 Tier generated approximately £314,045 in net revenue.
 
 ### Executive Overview
 
-![Executive Overview](dashboards/executive_overview.png)
+![Executive Overview](dashboards/Visualisations/executive_overview.png)
 
 ### Sales and Profitability
 
-![Sales and Profitability](dashboards/sales_profitability.png)
+![Sales and Profitability](dashboards/Visualisations/sales_profitability.png)
 
 ### Product and Market Performance
 
-![Product and Market Performance](dashboards/product_market_performance.png)
+![Product and Market Performance](dashboards/Visualisations/product_market_performance.png)
 
 ### Customer Segmentation
 
-![Customer Segmentation](dashboards/customer_segmentation.png)
+![Customer Segmentation](dashboards/Visualisations/customer_segmentation.png)
 
 ## Python Visualisations
 
